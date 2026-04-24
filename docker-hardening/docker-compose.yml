@@ -1,0 +1,25 @@
+version: '3'
+
+services:
+  app:
+    image: nginx
+    ports:
+      - "8080:80"
+    depends_on:
+      - db
+    
+    networks:
+      - frontend
+      - backend
+
+  db:
+    image: mysql:5.7
+    env_file:
+      - .env
+    networks:
+      - backend
+
+networks:
+  frontend:
+  backend:
+    internal: true

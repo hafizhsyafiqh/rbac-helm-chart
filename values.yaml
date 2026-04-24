@@ -1,0 +1,20 @@
+namespaces:
+  - b2c-dev
+  - b2b-dev
+
+permissions:
+  - role: basic-role
+    users:
+      - elkoadp@gmail.com
+
+  - role: portforward-role
+    users:
+      - elkoadp@gmail.com
+
+  - role: env-reader
+    users:
+      - elkoadp@gmail.com
+
+  - role: manage-deployment
+    users:
+      - elkoadp@gmail.com
